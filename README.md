@@ -9,7 +9,7 @@ Requires PHP: 8.2
 License: GPLv2 or later  
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Allows you to embed content within your blog post via WordPress ShortCode API and toggling the visibility of the content via a button.
+Allows you to embed content within your blog post via the WordPress Shortcode API and toggle its visibility via a button.
 
 ## Description
 WP-ShowHide hides part of a post behind a button, so something long -- a press release, a changelog, a spoiler -- does not fill the page until a reader asks for it. The button says how many words it is hiding, which is what Engadget does with their press releases. Example usage: `[showhide type="pressrelease"]Press Release goes in here.[/showhide]`

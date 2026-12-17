@@ -2,7 +2,7 @@
 /**
  * Plugin Name: WP-ShowHide
  * Plugin URI: https://lesterchan.net/portfolio/programming/php/
- * Description: Allows you to embed content within your blog post via WordPress ShortCode API and toggling the visibility of the content via a button.
+ * Description: Allows you to embed content within your blog post via the WordPress Shortcode API and toggle its visibility via a button.
  * Version: 3.0.0
  * Requires at least: 6.8
  * Requires PHP: 8.2
